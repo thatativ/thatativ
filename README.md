@@ -4,11 +4,11 @@
 ---
 
 ### What I use
-![C++](https://shields.io)
-![Qt](https://shields.io)
-![CMake](https://shields.io)
-![Python](https://shields.io)
-![Visual Studio](https://shields.io)
-![Git](https://shields.io)
+- C++20
+- Qt5
+- CMake
+- Python
+- Visual Studio
+- Git
 
 ---
